@@ -1,5 +1,10 @@
 ![image](https://user-images.githubusercontent.com/70463887/156845494-98037e66-82c1-46a2-9bdc-71330db17368.png)
 
-## What is Fundr?
+## Our Mission
 
-In the current generation, where time is a very limited resource, it is very essential to have an application which will serve the purpose of matching the founders of upcoming startups with the investors in the most convenient approach. Fundr focuses on fulfilling this purpose with the help of a card-swiping feature. The founders will be able to post their pitch which will be displayed as cards to the investors and the investor can either left swipe to reject or right swipe to accept the match. Once there is a successful match, both the parties will be able to mutually interact with each other and go forward with the process.
+In the current generation, where time is a very limited resource, it is very essential to have an application which will serve the purpose of matching the founders of upcoming startups with the investors in the most convenient approach.
+
+## How It Works?
+
+Our application focuses on fulfilling this purpose with the help of a card-swiping feature. The founders will be able to post their pitch which will be displayed as cards to the investors and the investor can either left swipe to reject or right swipe to accept the match. Once there is a successful match, both the parties will be able to mutually interact with each other and go forward with the process.
+
