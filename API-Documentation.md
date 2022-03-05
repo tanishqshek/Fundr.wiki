@@ -100,7 +100,7 @@
 
 **ENDPOINT –** api/auth/getpitch
 
-- **As a Founder, add a pitch for your company**
+- **Retrieve Details of various pitches**
 
 **Method:** GET
 
