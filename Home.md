@@ -1,5 +1,3 @@
-![image](https://user-images.githubusercontent.com/70463887/156845494-98037e66-82c1-46a2-9bdc-71330db17368.png)
-
 ## Our Mission
 
 In the current generation, where time is a very limited resource, it is very essential to have an application which will serve the purpose of matching the founders of upcoming startups with the investors in the most convenient approach.
