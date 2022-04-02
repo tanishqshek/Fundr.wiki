@@ -1,6 +1,6 @@
 **Fundr – API Documentation**
 
-## **Endpoint:**  api/signup
+## **ENDPOINT:**  api/signup
 
 - **Register as a Founder/Investor**
 
