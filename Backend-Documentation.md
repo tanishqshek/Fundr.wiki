@@ -1,6 +1,6 @@
-**Fundr – API Documentation**
+## **Fundr – API Documentation**
 
-## **ENDPOINT:**  api/signup
+#### **ENDPOINT:**  api/signup
 
 - **Register as a Founder/Investor**
 
@@ -46,7 +46,7 @@
 
 }
 
-## **ENDPOINT –** api/signin
+#### **ENDPOINT –** api/signin
 
 - **Log into the application**
 
@@ -82,7 +82,7 @@
 
 }
 
-## **ENDPOINT –** api/auth/postpitch
+#### **ENDPOINT –** api/auth/postpitch
 
 - **As a Founder, add a pitch for your company**
 
@@ -128,7 +128,7 @@
 
 }
 
-## **ENDPOINT –** api/auth/getpitch
+#### **ENDPOINT –** api/auth/getpitch
 
 - **Retrieve Details of various pitches**
 
