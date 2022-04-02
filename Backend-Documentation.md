@@ -1,10 +1,22 @@
 **Fundr – API Documentation**
 
-**ENDPOINT –** api/signup
+**Endpoint:**  api/signup
 
 - **Register as a Founder/Investor**
 
-**Method:** POST
+**Method:** 
+- POST
+
+
+**Fields:**
+| Key | Description | Type | Required |
+| --- | --- | --- | --- |
+| Name | Actual Name | string | yes |
+| Username | Username | string | yes |
+| Password | password | string | yes |
+| Mobile | Mobile Number | string | yes |
+| UserType | Type of the User | string | yes |
+
 
 **Sample Request:**
 
@@ -38,7 +50,15 @@
 
 - **Log into the application**
 
-**Method:** POST
+**Method:** 
+- POST
+
+**Fields:**
+| Key | Description | Type | Required |
+| --- | --- | --- | --- |
+| Username | Username | string | yes |
+| Password | password | string | yes |
+
 
 **Sample Request:**
 
@@ -66,7 +86,17 @@
 
 - **As a Founder, add a pitch for your company**
 
-**Method:** POST
+**Method:** 
+- POST
+
+**Fields:**
+| Key | Description | Type | Required |
+| --- | --- | --- | --- |
+| company_name | Name of the company | string | yes |
+| description | short description | string | yes |
+| image_url | url of logo | string | yes |
+| tags | comma seperated tags for the company | string | yes |
+
 
 **Sample Request:**
 
@@ -102,11 +132,18 @@
 
 - **Retrieve Details of various pitches**
 
-**Method:** GET
+**Method:** 
+- GET
 
-**Sample Response:**
+**Fields:**
+| Key | Description | Type | Required |
+| --- | --- | --- | --- |
+| Id | Name of the company | string | no |
+| company_name | short description | string | no |
+| tags | comma seperated tags for the company | string | no |
 
-  - **Success:**
+
+**Sample Request:**
 
 {
 
@@ -124,6 +161,9 @@
 
 }
 
+**Sample Response:**
+
+  - **Success:**
 ],
 
 &quot;status&quot;: &quot;200&quot;
