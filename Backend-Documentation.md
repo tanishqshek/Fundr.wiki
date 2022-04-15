@@ -30,7 +30,7 @@
 
 &quot;mobile&quot;: &quot;99897838268&quot;,
 
-&quot;usertype&quot;: &quot;I&quot;
+&quot;usertype&quot;: &quot;Investor&quot;
 
 }
 
@@ -40,9 +40,9 @@
 
 {
 
-&quot;message&quot;: &quot;Signed up successfully.&quot;,
+&quot;message&quot;: &quot;User created successfully.&quot;,
 
-&quot;status&quot;: &quot;200&quot;
+&quot;status&quot;: &quot;201&quot;
 
 }
 
@@ -78,7 +78,9 @@
 
 &quot;message&quot;: &quot;Signed in successfully.&quot;,
 
-&quot;status&quot;: &quot;200&quot;
+&quot;status&quot;: &quot;200&quot;,
+
+&quot;tags&quot;: [&quot;Banking&quot;]
 
 }
 
@@ -102,8 +104,6 @@
 
 {
 
-&quot;id&quot;: &quot;0&quot;,
-
 &quot;company\_name&quot;: &quot;Nidera&quot;,
 
 &quot;image\_url&quot;:
@@ -124,7 +124,7 @@
 
 &quot;message&quot;: &quot;Pitch added successfully.&quot;,
 
-&quot;status&quot;: &quot;200&quot;
+&quot;status&quot;: &quot;201&quot;
 
 }
 
@@ -135,15 +135,9 @@
 **Method:** 
 - GET
 
-**Fields:**
-| Key | Description | Type | Required |
-| --- | --- | --- | --- |
-| Id | Name of the company | string | no |
-| company_name | short description | string | no |
-| tags | comma seperated tags for the company | string | no |
+**Sample Response:**
 
-
-**Sample Request:**
+  - **Success:**
 
 {
 
@@ -161,11 +155,9 @@
 
 }
 
-**Sample Response:**
-
-  - **Success:**
 ],
 
 &quot;status&quot;: &quot;200&quot;
 
 }
+
