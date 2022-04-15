@@ -161,3 +161,29 @@
 
 }
 
+#### **ENDPOINT –** api/auth/swipe
+
+- **As a Investor, swipe right/left/up for various pitches displayed**
+
+**Method:** 
+- POST
+
+**Fields:**
+| Key | Description | Type | Required |
+| --- | --- | --- | --- |
+| action | swipe direction | string | yes |
+| target | user id of the founder | string | yes |
+| pitch_id | id of the pitch | string | yes |
+
+
+**Sample Request:**
+
+{
+
+    &quot; action &quot;: &quot; right &quot;,
+
+    &quot; target &quot;: &quot; 285da091-c54d-418c-a510-f75402251e2b &quot;,
+
+    &quot; pitch\_id &quot;: &quot; 4c9eb48e-1895-4e60-b40a-8d7d435dc746 &quot;
+
+}
