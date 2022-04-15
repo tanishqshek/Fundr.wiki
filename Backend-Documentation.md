@@ -180,10 +180,10 @@
 
 {
 
-    &quot; action &quot;: &quot; right &quot;,
+    "action": "right",
 
-    &quot; target &quot;: &quot; 285da091-c54d-418c-a510-f75402251e2b &quot;,
+    "target": "285da091-c54d-418c-a510-f75402251e2b",
 
-    &quot; pitch\_id &quot;: &quot; 4c9eb48e-1895-4e60-b40a-8d7d435dc746 &quot;
+    "pitch_id": "4c9eb48e-1895-4e60-b40a-8d7d435dc746"
 
 }
