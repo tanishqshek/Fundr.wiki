@@ -13,6 +13,9 @@ We have created the following pages:
 11.	Privacy Page
  
 # Home Page
+
+![home page](https://i.pinimg.com/564x/e8/44/1b/e8441b7b93abb5f5fd38ca6a2d0fc421.jpg)
+
 The home page is the landing page of our website. It includes the following components/information:
 1.	Our Mission
 2.	How It Works
@@ -28,6 +31,9 @@ The home page is the landing page of our website. It includes the following comp
 
  
 # Process Page
+
+![process page](https://i.pinimg.com/564x/1c/c1/d7/1cc1d70f9ba92ad47580819bc3093a8f.jpg)
+
 The process page tells user about the process to grow their business. It includes three basic steps:
 1.	Raising Funds
 2.	Extend Your Reach
@@ -38,6 +44,9 @@ The process page tells user about the process to grow their business. It include
 * <code>Build Your Business</code>: Provides details about ‘What are the key factors to build a business?’.
  
 # Sign Up Page
+
+![sign up page](https://i.pinimg.com/564x/86/2e/e1/862ee15f5f0785879add134be36f974a.jpg)
+
 This page lets the user sign up and includes the option to sign up as a founder or an investor. Every field in a mandatory field. It takes user to a form for registering a new user in the system which has following fields:
 1.	First Name (String)
 2.	Last Name (String)
@@ -60,6 +69,9 @@ This page lets the user sign up and includes the option to sign up as a founder 
 * <code>Register Button</code>: After the user enters their data, they can click on this button to create their account.
 
 # Sign In Page
+
+![sign in page](https://i.pinimg.com/564x/71/b9/e9/71b9e96994cdeeadcb3390d7983468f3.jpg)
+
 This page lets the user sign in with the email they have registered with during the time of sign up. To sign in, the page will have the following fields:
 1.	E-mail Address (String)
 2.	Password (Alphanumeric)
@@ -74,6 +86,9 @@ This page lets the user sign in with the email they have registered with during 
 * <code>Sign Up Link</code>: If a user has not created an account on the website yet, they can click on this link to sign up.
  
 # Business Idea Page
+
+![business idea page](https://i.pinimg.com/564x/b0/30/18/b0301826ef3a4d61f2d6bf9e4b997ad5.jpg)
+
 This page is only shown to the founders who want to start their business and raise funds for their company. The main components included in this page are:
 1.	Company Name (String)
 2.	Tags (Drop-down)
@@ -123,6 +138,9 @@ The card will display the following information:
 * <code>Business Idea</code>: The business idea descried by the founder is displayed here.
  
 # Tags Filter Page
+
+![tags filter page](https://i.pinimg.com/564x/b0/34/63/b03463e8ee1d93f01e0d442bd523d634.jpg)
+
 This page is only for investors and is shown before the investor dashboard page. This page gives the feature for the investors to select the tags which will filter the cards. Only the cards having the tags selected by the investor will be shown. 
 1.	Tags
 2.	Submit Button
@@ -155,12 +173,21 @@ This page is only for investors and is shown before the investor dashboard page.
 * <code>Submit Button</code>: After selecting the appropriate tags, investor will click on this button to redirect to the investor dashboard page.
 
 # Founder Dashboard Page
+
+![founder dashboard page](https://i.pinimg.com/564x/e4/03/4f/e4034f5c0d8f7b17cb0ec417a36c9891.jpg)
+
 This page will be shown when the founder will submit the details about their start up.
  
 # Error Page
+
+![error page](https://i.pinimg.com/564x/70/0f/4a/700f4a423c2b4f7489f7adb73e57db64.jpg)
+
 This is the error page showing the error 404 message whenever error 404 has been encountered.
  
 # Settings Page
+
+![settings page](https://i.pinimg.com/564x/18/1d/f8/181df8a0bd6c25ff3874f366c0e99c2a.jpg)
+
 This is the page when the user, be it founder or investor, can view their basic information. It displays the following fields:
 
 1.	Name
@@ -175,6 +202,9 @@ This is the page when the user, be it founder or investor, can view their basic 
 
 
 # Privacy Page
+
+![privacy page](https://i.pinimg.com/564x/a0/07/8e/a0078e5ff1719ddf13c3ee76b8fd4907.jpg)
+
 This page allows the user to reset their password. The page includes the following fields:
 
 1.	Password (Alphanumeric)
