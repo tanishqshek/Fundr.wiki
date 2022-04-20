@@ -11,3 +11,7 @@ Our application focuses on fulfilling this purpose with the help of a card-swipi
 Founder
 
 ![Founder storyboard](https://i.pinimg.com/564x/2a/bc/cc/2abccc7fa9c01ebe08803d19e1531d6e.jpg)
+
+Investor
+
+![Investor storyboard](https://i.pinimg.com/564x/9b/69/ec/9b69eca7f733fac2c509be6f6e91ea69.jpg)
